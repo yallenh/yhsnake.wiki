@@ -53,3 +53,9 @@ module.exports = {
   },
 };
 ```
+
+### 3. Write your code and check
+```
+$ ./node_modules/.bin/webpack-dev-server
+```
+http://localhost:8080/public/
