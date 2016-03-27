@@ -1,11 +1,11 @@
 Welcome to the yhsnake wiki!
 
-### Setting ES6 with Webpack and Babel
+Setting ES6 with Webpack and Babel
+---
 * https://facebook.github.io/react/docs/getting-started.html#using-react-from-npm
 * https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html
 
-1. Install dependencies
----
+### 1. Install dependencies
 ```
 // init package.json
 $ npm init
@@ -26,8 +26,8 @@ $ npm install --save-dev babel-preset-react
 ```
 
 
-2. Write your `webpack.config.js`
----
+### 2. Write your `webpack.config.js`
+
 ```
 var path = require('path');
 var webpack = require('webpack');
